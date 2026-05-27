@@ -1,0 +1,4 @@
+{
+  "deskripsi": solveJsonPath($.transaction_data.reff_no),
+  "response_code": "trim(kanan(solveJsonPath($.transaction_data.reff_no), 2))"
+}
